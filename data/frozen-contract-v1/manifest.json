@@ -1,0 +1,11 @@
+{
+  "change_events": 60,
+  "corpus_sha256": "44a087d8d3ea5a330a5da653c008e4ccc739c3a5e489ac8955537c426717bb41",
+  "episodes": 30,
+  "families": 5,
+  "generator_version": "contract-v1",
+  "independent_held_out": false,
+  "messages": 300,
+  "quality_claim_allowed": false,
+  "synthetic": true
+}

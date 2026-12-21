@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "project_id": "synthetic-api-launch",
+  "events": [
+    { "event_kind": "early_completion", "summary": "Critical implementation finished two days early" },
+    { "event_kind": "duration_overrun", "summary": "Security validation needs two extra days" },
+    { "event_kind": "team_departure", "summary": "Assigned reviewer became unavailable" },
+    { "event_kind": "license_expiry", "summary": "Required test licence expires before deployment" },
+    { "event_kind": "scope_change", "summary": "Manager added an audit export requirement" }
+  ]
+}

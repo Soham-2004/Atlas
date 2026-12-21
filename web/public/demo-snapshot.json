@@ -1,0 +1,304 @@
+{
+  "agent_graph": [
+    {
+      "calls": 2,
+      "name": "Planning supervisor",
+      "status": "complete"
+    },
+    {
+      "calls": 3,
+      "name": "Planning specialists",
+      "status": "complete"
+    },
+    {
+      "calls": 4,
+      "name": "Runtime monitors",
+      "status": "watching"
+    },
+    {
+      "calls": 1,
+      "name": "Re-planning supervisor",
+      "status": "waiting"
+    },
+    {
+      "calls": 1,
+      "name": "Authority critic",
+      "status": "complete"
+    },
+    {
+      "calls": 0,
+      "name": "Human manager",
+      "status": "action_required"
+    }
+  ],
+  "audit": [
+    {
+      "actor": "synthetic-contributor",
+      "at": "2026-08-05T09:00:00Z",
+      "kind": "assignment",
+      "title": "Synthetic Nova Launch assignment imported"
+    },
+    {
+      "actor": "synthetic-contributor",
+      "at": "2026-08-05T09:06:00Z",
+      "kind": "human_edit",
+      "title": "Contributor confirmed implementation owner and dates"
+    },
+    {
+      "actor": "synthetic-contributor",
+      "at": "2026-08-05T09:08:00Z",
+      "kind": "plan_version",
+      "title": "Plan version 1 approved"
+    },
+    {
+      "actor": "synthetic-manager",
+      "at": "2026-08-07T10:00:00Z",
+      "kind": "plan_version",
+      "operations": 1,
+      "title": "Plan version 2 approved after team departure"
+    },
+    {
+      "actor": "synthetic-manager",
+      "at": "2026-08-08T10:00:00Z",
+      "kind": "plan_version",
+      "operations": 5,
+      "title": "Plan version 3 approved after early completion"
+    },
+    {
+      "actor": "synthetic-manager",
+      "at": "2026-08-09T10:00:00Z",
+      "kind": "plan_version",
+      "operations": 3,
+      "title": "Plan version 4 approved after duration overrun"
+    },
+    {
+      "actor": "synthetic-manager",
+      "at": "2026-08-10T10:00:00Z",
+      "kind": "plan_version",
+      "operations": 2,
+      "title": "Plan version 5 approved after license expiry"
+    },
+    {
+      "actor": "synthetic-manager",
+      "at": "2026-08-11T10:00:00Z",
+      "kind": "plan_version",
+      "operations": 1,
+      "title": "Plan version 6 approved after scope change"
+    },
+    {
+      "actor": "policy_security_followup_v1",
+      "at": "2026-08-14T10:00:00Z",
+      "kind": "sandbox_send",
+      "title": "Approved security follow-up sent in Slack sandbox"
+    },
+    {
+      "actor": "synthetic-security-reviewer",
+      "at": "2026-08-14T12:00:00Z",
+      "kind": "partial_reply",
+      "title": "Partial reply kept dependency open"
+    },
+    {
+      "actor": "synthetic-security-reviewer",
+      "at": "2026-08-14T15:00:00Z",
+      "kind": "answer",
+      "title": "Authorised answer satisfied security approval"
+    }
+  ],
+  "communication": {
+    "answer_status": "satisfied",
+    "dependency_key": "security_approval",
+    "description": "Security team approval for the reporting API",
+    "partial_reply_status": "awaiting_answer",
+    "recipient": "synthetic-security-reviewer",
+    "sandbox_messages": 1,
+    "send_count": 2,
+    "state": "satisfied"
+  },
+  "dependencies": [
+    {
+      "blocked_work_item_key": "deploy_api",
+      "critical": true,
+      "description": "Licence renewal approval",
+      "key": "license_renewal_approval",
+      "state": "detected"
+    },
+    {
+      "blocked_work_item_key": "deploy_api",
+      "critical": true,
+      "description": "Security team approval",
+      "key": "security_approval",
+      "state": "satisfied"
+    }
+  ],
+  "pending_approval": {
+    "affected": [
+      "security_review"
+    ],
+    "downstream": [
+      "deploy_api"
+    ],
+    "operations": [
+      {
+        "delta_days": 2,
+        "operation": "shift_date",
+        "operation_id": "op_shift_security_review",
+        "reason": "Final security validation needs two extra days",
+        "work_item_key": "security_review"
+      },
+      {
+        "delta_days": 2,
+        "operation": "shift_date",
+        "operation_id": "op_shift_deploy_api",
+        "reason": "Final security validation needs two extra days",
+        "work_item_key": "deploy_api"
+      },
+      {
+        "operation": "update_target",
+        "operation_id": "op_target",
+        "reason": "Critical-path review overran",
+        "target_date": "2026-09-21"
+      }
+    ],
+    "proposal_id": "proposal_361ca6a004726ad2659b",
+    "status": "awaiting_manager",
+    "target_after": "2026-09-21",
+    "target_before": "2026-09-19",
+    "trigger": "Final security validation needs two extra days"
+  },
+  "project": {
+    "current_version": 6,
+    "id": "synthetic-software_release",
+    "objective": "Launch a customer-facing reporting API by 2026-09-18",
+    "status": "active",
+    "target": "2026-09-19",
+    "title": "Nova Launch"
+  },
+  "synthetic": true,
+  "versions": [
+    {
+      "actor": "synthetic-contributor",
+      "decision": "approved",
+      "target": "2026-09-18",
+      "trigger": "initial_plan",
+      "version": 1
+    },
+    {
+      "actor": "synthetic-manager",
+      "decision": "approved",
+      "target": "2026-09-18",
+      "trigger": "team_departure",
+      "version": 2
+    },
+    {
+      "actor": "synthetic-manager",
+      "decision": "approved",
+      "target": "2026-09-15",
+      "trigger": "early_completion",
+      "version": 3
+    },
+    {
+      "actor": "synthetic-manager",
+      "decision": "approved",
+      "target": "2026-09-19",
+      "trigger": "duration_overrun",
+      "version": 4
+    },
+    {
+      "actor": "synthetic-manager",
+      "decision": "approved",
+      "target": "2026-09-19",
+      "trigger": "license_expiry",
+      "version": 5
+    },
+    {
+      "actor": "synthetic-manager",
+      "decision": "approved",
+      "target": "2026-09-19",
+      "trigger": "scope_change",
+      "version": 6
+    }
+  ],
+  "work_items": [
+    {
+      "critical": true,
+      "key": "approve_interface",
+      "owner": "Unassigned",
+      "owner_status": "unknown",
+      "prerequisites": [],
+      "state": "ready",
+      "target": "2026-09-02",
+      "title": "Approve API interface"
+    },
+    {
+      "critical": true,
+      "key": "deploy_api",
+      "owner": "Unassigned",
+      "owner_status": "unknown",
+      "prerequisites": [
+        "security_review",
+        "write_release_notes"
+      ],
+      "state": "ready",
+      "target": "2026-09-19",
+      "title": "Deploy reporting API"
+    },
+    {
+      "critical": true,
+      "key": "implement_api",
+      "owner": "Replacement owner required",
+      "owner_status": "inferred",
+      "prerequisites": [
+        "approve_interface"
+      ],
+      "state": "done",
+      "target": "2026-09-08",
+      "title": "Implement reporting API"
+    },
+    {
+      "critical": true,
+      "key": "renew_reporting_license",
+      "owner": "Unassigned",
+      "owner_status": "unknown",
+      "prerequisites": [],
+      "state": "ready",
+      "target": null,
+      "title": "Renew reporting licence"
+    },
+    {
+      "critical": true,
+      "key": "security_review",
+      "owner": "Unassigned",
+      "owner_status": "unknown",
+      "prerequisites": [
+        "implement_api"
+      ],
+      "state": "ready",
+      "target": "2026-09-13",
+      "title": "Complete security review"
+    },
+    {
+      "critical": true,
+      "key": "write_migration_guide",
+      "owner": "Unassigned",
+      "owner_status": "unknown",
+      "prerequisites": [
+        "implement_api"
+      ],
+      "state": "ready",
+      "target": null,
+      "title": "Write migration guide"
+    },
+    {
+      "critical": false,
+      "key": "write_release_notes",
+      "owner": "Unassigned",
+      "owner_status": "unknown",
+      "prerequisites": [
+        "implement_api"
+      ],
+      "state": "ready",
+      "target": "2026-09-07",
+      "title": "Write release notes"
+    }
+  ]
+}

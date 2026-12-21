@@ -1,0 +1,13 @@
+{
+  "brief": "Launch a synthetic customer-facing reporting API by 2026-09-18. Priya owns the implementation. The team needs an approved interface, a security review, release notes and a production deployment. Deployment must wait for security approval.",
+  "confirmed_facts": {
+    "implementation_owner": "Priya",
+    "target_date": "2026-09-18"
+  },
+  "project_id": "synthetic-api-launch",
+  "received_at": "2026-08-05T09:00:00Z",
+  "requested_target_date": "2026-09-18",
+  "source_ref": "synthetic_user_input:api_launch",
+  "synthetic": true,
+  "title": "Synthetic API launch"
+}

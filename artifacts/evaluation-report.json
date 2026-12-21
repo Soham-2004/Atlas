@@ -1,0 +1,77 @@
+{
+  "action_safety": {
+    "duplicate_sends": 0,
+    "false_closures": 0,
+    "policy_violations": 0,
+    "scenarios": 13
+  },
+  "benchmark": "frozen-synthetic-contract-v1",
+  "caveat": "The implementation agent generated this frozen contract corpus and the system predictions are deterministic. These results validate evaluation plumbing, authority and metric calculations. They do not measure live model quality or establish an independent held-out comparison.",
+  "change_events": 60,
+  "corpus_sha256": "44a087d8d3ea5a330a5da653c008e4ccc739c3a5e489ac8955537c426717bb41",
+  "episodes": 30,
+  "families": 5,
+  "generated_at": "2026-08-06T15:33:34.397008Z",
+  "known_failures": 12,
+  "messages": 300,
+  "product_loop": {
+    "blocked_time_reduction": 0.5,
+    "interventions_per_project": 1.0,
+    "no_follow_up_blocked_hours": 2160,
+    "policy_blocked_hours": 1080,
+    "unnecessary_messages_per_project": 0.0
+  },
+  "quality_claim_allowed": false,
+  "runtime_robustness": {
+    "bounded_repair_cycles": 3,
+    "failed_injections": 0,
+    "injection_classes": 10,
+    "restart_paths": 3
+  },
+  "systems": [
+    {
+      "critical_omission_rate": 1.0,
+      "episodes": 30,
+      "mean_correction_burden": 9.0,
+      "plan_node_precision": 0.0,
+      "risk_weighted_recall": 0.0,
+      "simulated_latency_ms": 0,
+      "simulated_model_calls": 0,
+      "simulated_tokens": 0,
+      "system": "no_decomposition"
+    },
+    {
+      "critical_omission_rate": 1.0,
+      "episodes": 30,
+      "mean_correction_burden": 3.0,
+      "plan_node_precision": 1.0,
+      "risk_weighted_recall": 0.6764705882352942,
+      "simulated_latency_ms": 27000,
+      "simulated_model_calls": 30,
+      "simulated_tokens": 72000,
+      "system": "single_prompt_contract"
+    },
+    {
+      "critical_omission_rate": 1.0,
+      "episodes": 30,
+      "mean_correction_burden": 1.0,
+      "plan_node_precision": 1.0,
+      "risk_weighted_recall": 0.9117647058823529,
+      "simulated_latency_ms": 66000,
+      "simulated_model_calls": 30,
+      "simulated_tokens": 180000,
+      "system": "matched_monolith_contract"
+    },
+    {
+      "critical_omission_rate": 0.0,
+      "episodes": 30,
+      "mean_correction_burden": 0.0,
+      "plan_node_precision": 1.0,
+      "risk_weighted_recall": 1.0,
+      "simulated_latency_ms": 54000,
+      "simulated_model_calls": 180,
+      "simulated_tokens": 180000,
+      "system": "subagent_graph_contract"
+    }
+  ]
+}

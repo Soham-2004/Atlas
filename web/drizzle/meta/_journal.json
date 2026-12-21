@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1786472103714,
+      "tag": "0000_woozy_firebrand",
+      "breakpoints": true
+    }
+  ]
+}
